@@ -61,7 +61,7 @@ def main():
               "datePublished": n['data'], "dateModified": n['data'], "inLanguage": "pt-BR", "mainEntityOfPage": url, "image": [f"{SITE}/cartao.jpg"],
               "author": {"@type": "Person", "name": AUTOR, "jobTitle": "Advogado", "url": SITE},
               "publisher": {"@type": "Organization", "name": f"{AUTOR} – Advocacia", "logo": {"@type": "ImageObject", "url": f"{SITE}/icon.png"}}}
-        corpo = ''.join(f'<p>{e(p)}</p>' for p in str(n['texto']).split('\n') if p.strip())
+        corpo = ''.join((f'<h3>{e(p.strip()[3:])}</h3>' if p.strip().startswith('## ') else f'<p>{e(p)}</p>') for p in str(n['texto']).split('\n') if p.strip())
         fonte = f'<p class="sub">Fonte: <a href="{e(n["fonte"])}" target="_blank" rel="noopener nofollow" data-umami-event="noticia-fonte">{e(n.get("fonteNome") or "link")}</a></p>' if n.get('fonte') else ''
         d = n['data']
         wa = e(f"https://wa.me/{WA}?text=" + urllib.parse.quote(f"Olá, Dr. Rafael! Li a notícia \"{n['titulo']}\" no seu site e tenho uma dúvida."))
