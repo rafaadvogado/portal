@@ -1,6 +1,14 @@
 [
  {
   "data": "2026-12-16",
+  "id": "2026-12-16-pensao-por-morte-ec-143-pagamento-desde-pedido",
+  "titulo": "Pensão por morte: com a EC 143, pagamento pode começar só na data do pedido",
+  "fonte": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+  "fonteNome": "Emenda Constitucional nº 143/2026 (art. 195, § 21) – Presidência da República",
+  "texto": "A Emenda Constitucional 143/2026, publicada em edição extra do Diário Oficial da União de 13 de dezembro, incluiu no art. 195 da Constituição o § 21, segundo o qual \"a concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira\". Na leitura de parte dos especialistas em direito previdenciário, isso significa que, para mortes ocorridas a partir da vigência da emenda, a pensão por morte só seria paga desde a data do pedido ao INSS (a chamada DER), e não mais desde a data do óbito.\nAté agora, o art. 74 da Lei 8.213/1991 garante a pensão desde o óbito quando o pedido é feito em até 180 dias, no caso de filhos menores de 16 anos, ou em até 90 dias, para os demais dependentes; só depois desse prazo o pagamento começava no requerimento. Se prevalecer a nova leitura, esses prazos deixam de proteger a família: cada dia entre o falecimento e o pedido pode representar um mês ou mais de pensão perdida, sem direito a atrasados. O mesmo raciocínio pode alcançar outros benefícios que hoje começam antes do pedido, como o auxílio por incapacidade temporária.\nO tema ainda não está fechado. A emenda não trouxe regra de transição, a lei não foi alterada e, até a publicação desta notícia, não localizamos ato do INSS ou do Ministério da Previdência regulamentando o ponto. A emenda também é questionada no Supremo Tribunal Federal por ação do Conselho Federal da OAB, ainda sem decisão. Enquanto isso, a orientação prudente é não esperar: em caso de falecimento, os dependentes devem pedir a pensão o quanto antes pelo Meu INSS ou pelo telefone 135, mesmo que ainda faltem alguns documentos, que podem ser apresentados depois em exigência. Óbitos anteriores à emenda continuam regidos pela regra antiga. Cada caso tem particularidades."
+ },
+ {
+  "data": "2026-12-16",
   "id": "2026-12-16-inss-tempo-medio-espera-21-dias-fila-cresce",
   "titulo": "INSS: espera média cai para 21 dias, mas fila de pedidos volta a crescer",
   "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
