@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rafaelmsouza.adv.br/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
-  <url><loc>https://rafaelmsouza.adv.br/noticias/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rafaelmsouza.adv.br/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority></url>
+  <url><loc>https://rafaelmsouza.adv.br/noticias/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rafaelmsouza.adv.br/noticias/2026-12-19-adi-8074-ec-143-stf-relator-liminar.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
   <url><loc>https://rafaelmsouza.adv.br/noticias/2026-12-18-salario-minimo-1743-confirmado-contribuicoes-inss-2027.html</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://rafaelmsouza.adv.br/noticias/2026-12-18-desenrola-3-0-aposentados-inss-banco-sem-tarifa.html</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://rafaelmsouza.adv.br/noticias/2026-12-17-recesso-judiciario-processo-inss-20-dezembro-20-janeiro.html</loc><lastmod>2026-12-17</lastmod><priority>0.6</priority></url>
@@ -44,5 +45,5 @@
   <url><loc>https://rafaelmsouza.adv.br/noticias/2026-11-10-inss-piso-aposentadoria-2027-1741.html</loc><lastmod>2026-11-10</lastmod><priority>0.6</priority></url>
   <url><loc>https://rafaelmsouza.adv.br/noticias/2026-11-09-inss-biometria-bloqueio-falso.html</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://rafaelmsouza.adv.br/noticias/2026-11-08-calendario-novembro.html</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://rafaelmsouza.adv.br/privacidade.html</loc><lastmod>2026-12-18</lastmod><priority>0.2</priority></url>
+  <url><loc>https://rafaelmsouza.adv.br/privacidade.html</loc><lastmod>2026-12-19</lastmod><priority>0.2</priority></url>
 </urlset>
